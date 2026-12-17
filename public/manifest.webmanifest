@@ -1,0 +1,18 @@
+{
+  "name": "ChargeBoost — Smart Battery Monitoring",
+  "short_name": "ChargeBoost",
+  "description": "Understand battery status and manage your ChargeBoost usage habits.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0F0F1A",
+  "theme_color": "#0F0F1A",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

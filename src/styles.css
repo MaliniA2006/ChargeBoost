@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #e0e0ff;
+  background: #0f0f1a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select { font: inherit; }
+button { -webkit-tap-highlight-color: transparent; }
+::selection { background: rgba(74, 144, 217, .35); }
+
+.light-theme {
+  color: #202034;
+  background: #f3f5fb;
+}
+.light-theme .app-shell { background: #f3f5fb; }
+.light-theme .surface { background: #fff; border-color: #e2e5f0; box-shadow: 0 12px 35px rgba(30, 30, 54, .06); }
+.light-theme .text-main { color: #202034; }
+.light-theme .text-muted { color: #686b7d; }
+.light-theme .sidebar { background: #fff; border-color: #e2e5f0; }
+.light-theme header, .light-theme nav[aria-label="Primary navigation"] { background: rgba(255, 255, 255, .95); }
+.light-theme .soft-surface { background: #f7f8fc; border-color: #e5e7f0; }
+.light-theme .field { color: #202034; background: #f7f8fc; border-color: #e2e5f0; }
+
+.focus-ring:focus-visible { outline: 2px solid #78b9fa; outline-offset: 3px; }
+input[type="range"] { accent-color: #4a90d9; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
